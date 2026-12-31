@@ -142,6 +142,8 @@ the badges up to date.
 
 * The photo of the Moon: NASA's Scientific Visualization Studio,
   [Moon Phase and Libration](https://svs.gsfc.nasa.gov/5048); LRO, LROC mosaic: Arizona State University.
+* The photo under the clear tiles of the sample picture above (only in `assets/`, not in the plugin): NASA/Bill
+  Ingalls, [Moonrise on the 50th Anniversary of the Apollo 11 Launch](https://images.nasa.gov/details/NHQ201907160022).
 * The stars: the Yale Bright Star Catalogue, 5th revised edition (D. Hoffleit and W. H. Warren Jr., NASA Astronomical
   Data Center, 1991).
 * The lines and the name places of the constellations:
